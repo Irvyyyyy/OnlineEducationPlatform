@@ -219,4 +219,12 @@ public class UserApiController {
                     .body(ApiResponse.error("用户ID格式错误"));
         }
     }
+
+    // 添加在UserController类中
+    @GetMapping("/comments")
+    public String showComments() {
+        return "comments";
+    }
+
+
 }
