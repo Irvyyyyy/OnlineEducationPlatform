@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>500 - 服务器错误</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        h1 { color: #ff6b6b; }
+        .container { max-width: 600px; margin: 0 auto; }
+        .btn { display: inline-block; padding: 10px 20px;
+            background: #4CAF50; color: white; text-decoration: none;
+            border-radius: 5px; margin-top: 20px; }
+        .error-details { background: #f8f9fa; padding: 15px;
+            border-radius: 5px; margin: 20px 0;
+            text-align: left; font-family: monospace; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>500</h1>
+    <h2>服务器内部错误</h2>
+    <p>抱歉，服务器发生了错误。</p>
+
+    <div class="error-details">
+        <p>错误时间：<span id="error-time"></span></p>
+        <p>请稍后重试或联系管理员。</p>
+    </div>
+
+    <a href="/" class="btn">返回首页</a>
+    <a href="javascript:history.back()" class="btn">返回上一页</a>
+</div>
+
+<script>
+    document.getElementById('error-time').textContent = new Date().toLocaleString();
+</script>
+</body>
+</html>
